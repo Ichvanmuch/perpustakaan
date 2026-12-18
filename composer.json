@@ -1,0 +1,10 @@
+{
+    "name": "ichvan/perpustakaan",
+    "description": "Proyek OOP Perpustakaan - Lab PBO Pertemuan 7",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
